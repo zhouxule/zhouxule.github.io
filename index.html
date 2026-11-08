@@ -730,21 +730,12 @@
                 </li>
 
                 <li lang="en">
-                    <strong>Embedded Firmware & Peripheral Integration:</strong>
-                    Adapted display and RTC drivers to support different hardware components, integrated user input and timekeeping functions, and completed hardware-software integration and functional verification across successive revisions.
-                </li>
-                <li lang="zh">
-                    <strong>嵌入式固件与外设集成：</strong>
-                    修改并适配显示屏及 RTC 底层驱动，以支持不同硬件器件，集成按键输入与时钟功能，并在多轮硬件迭代中完成软硬件联调及功能验证。
-                </li>
-
-                <li lang="en">
                     <strong>DFM, BOM Optimization & Reliability Improvement:</strong>
-                    Evaluated alternative RTC components to address the cost and quality consistency issues of DS3231 chips, implementing hardware and driver modifications accordingly. Identified field issues involving SMA antenna connector damage and enclosure design, then refined PCB layouts and connector placement through repeated redesign and rework.
+                    Edited and adapted the display, integrated button input and clock functions, and addressed the cost and quality consistency issues of DS3231 chips by evaluating alternative RTC components and implementing corresponding hardware and driver modifications. Identified field issues involving SMA antenna connector damage and enclosure design, then refined PCB layouts and connector placement through repeated redesign and rework.
                 </li>
                 <li lang="zh">
                     <strong>DFM、BOM 成本优化与可靠性改进：</strong>
-                    针对 DS3231 芯片成本较高及市场器件质量参差不齐的问题，评估替代 RTC 方案并修改硬件设计与驱动；根据实际使用及返修反馈，针对 SMA 天线接口易损坏导致返修率较高、3D 打印外壳结构不合理等问题，多次优化 PCB 布局及接口位置。
+                    修改并适配显示屏，集成按键输入与时钟功能，并针对 DS3231 芯片成本较高及市场器件质量参差不齐的问题，评估替代 RTC 方案并修改硬件设计与驱动；根据实际使用及返修反馈，针对 SMA 天线接口易损坏导致返修率较高、3D 打印外壳结构不合理等问题，多次优化 PCB 布局及接口位置。
                 </li>
 
                 <li lang="en">
@@ -753,7 +744,7 @@
                 </li>
                 <li lang="zh">
                     <strong>产品验证与交付：</strong>
-                    独立完成六轮软硬件迭代，负责器件采购、SMT 贴片、功能测试、问题排查及售后支持，累计销售交付 100 余台。
+                    独立完成六轮软硬件迭代，负责器件采购、SMT 贴片、功能测试、问题排查及售后支持，累计销售交付 100+ 台。
                 </li>
             </ul>
         </div>
@@ -761,16 +752,26 @@
         <div class="item">
             <div class="item-header">
                 <span class="title" lang="en">BLDC FOC & Motor Control Research</span>
-                <span class="title" lang="zh">无刷电机 FOC 与电机控制入门研究</span>
-                <span class="subtitle" lang="en">CHANGZHOU ET MOTOR CO.,LTD</span>
+                <span class="title" lang="zh">无刷电机 FOC 与电机控制研究</span>
+                <span class="subtitle" lang="en">CHANGZHOU ET MOTOR CO., LTD.</span>
                 <span class="subtitle" lang="zh">常州易尔泰智能传动技术有限公司</span>
                 <span class="date">2026.04 — 2026.06</span>
             </div>
             <ul>
-                <li lang="en"><strong>Platform Bring-up:</strong> Based on STM32G4 series; leveraged AI-Augmented Development to bring up the control framework for FOC-capable control and high-resolution PWM.</li>
-                <li lang="zh"><strong>平台 Bring-up：</strong>基于 STM32G4 系列，借助 AI 增强开发完成控制框架 bring-up，支持 FOC 控制与高分辨率 PWM。</li>
-                <li lang="en"><strong>Control goals:</strong> Implement closed-loop speed/position and current-loop control with encoder and current-sensor feedback.</li>
-                <li lang="zh"><strong>控制目标：</strong>实现速度/位置闭环与电流环控制，使用编码器与电流传感器做反馈。</li>
+                <li lang="en"><strong>Hardware Bring-up & Debugging:</strong> Studied and brought up a three-phase inverter based on STM32G431 and six MOSFETs; debugged gate-driver, bootstrap and half-bridge circuits through voltage measurements and oscilloscope signal verification.</li>
+                <li lang="zh"><strong>硬件 Bring-up 与调试：</strong>基于 STM32G431 和六个 MOSFET 搭建三相逆变驱动平台，通过电压测量与示波器波形验证，排查栅极驱动、自举供电及半桥电路问题。</li>
+
+                <li lang="en"><strong>MCU Peripheral Integration:</strong> Configured TIM1 complementary PWM with dead-time insertion, ADC, DMA, SPI and UART for motor-drive control, synchronized sampling and debugging.</li>
+                <li lang="zh"><strong>MCU 外设集成：</strong>配置 TIM1 互补 PWM 与死区、ADC、DMA、SPI 和 UART，实现电机驱动控制、同步采样及调试数据传输。</li>
+
+                <li lang="en"><strong>Encoder Communication:</strong> Integrated an AS5047P magnetic encoder over SPI; diagnosed communication issues by checking timing configuration and clock phase, and implemented rotor-angle acquisition and electrical zero calibration.</li>
+                <li lang="zh"><strong>编码器通信：</strong>通过 SPI 接入 AS5047P 磁编码器，排查通信时序与时钟相位问题，实现转子角度读取及电角度零位校准。</li>
+
+                <li lang="en"><strong>FOC Control Integration:</strong> Integrated Clarke/Park transformations, inverse Park transformation and SVPWM, together with d/q-axis current PI and speed PID control for motor operation and closed-loop tuning.</li>
+                <li lang="zh"><strong>FOC 控制集成：</strong>集成 Clarke/Park 变换、反 Park 变换及 SVPWM，并结合 d/q 轴电流 PI 与速度 PID 控制开展电机运行和闭环调试。</li>
+
+                <li lang="en"><strong>System Testing & Interface:</strong> Integrated current-sensing feedback, LCD status display and potentiometer-based speed input; used UART and VOFA+ to monitor control variables and investigate low-speed performance.</li>
+                <li lang="zh"><strong>系统测试与交互：</strong>接入电流采样反馈，集成 LCD 状态显示与电位器调速功能，并通过 UART 和 VOFA+ 监测控制变量、排查低速运行问题。</li>
             </ul>
         </div>
 
@@ -855,6 +856,8 @@
             <div class="item-header">
                 <span class="title" lang="en">F1 Racing Simulator Hardware Development</span>
                 <span class="title" lang="zh">F1 赛车模拟器硬件架构开发</span>
+                <span class="subtitle" lang="en">Shenzhen Renwan Technology Co., Ltd.</span>
+                <span class="subtitle" lang="zh">深圳市任玩科技有限公司</span>
                 <span class="date">2024.02 — 2025.06</span>
             </div>
             <ul>
@@ -1193,20 +1196,20 @@
             <ul>
                 <li lang="en">
                     <strong>Product Definition & Hardware Architecture:</strong>
-                    Independently transformed an open-source ESP32 + SX1276 receiver into a standalone product. Replaced the relatively expensive TTGO development board with a custom ESP32 module + PCB architecture, enabling greater hardware customization and integration of a larger display, physical buttons, and RTC functionality while reducing hardware cost.
+                    Independently transformed an open-source ESP32 + SX1276 receiver into a standalone product. Replaced the relatively expensive development board with a custom ESP32 module + PCB architecture, enabling greater hardware customization and integration of a larger display, physical buttons, and RTC functionality while reducing hardware cost.
                 </li>
                 <li lang="zh">
                     <strong>产品定义与硬件架构：</strong>
-                    基于 LILYGO ESP32 + SX1276 接收方案，独立推进产品化开发。针对原 TTGO 开发板成本较高、扩展能力有限的问题，改用 ESP32 模组与自主设计 PCB，在降低硬件成本的同时，实现大尺寸显示屏、实体按键及 RTC 等功能扩展。
+                    基于 LILYGO ESP32 + SX1276 接收方案，独立推进产品化开发。针对原开发板成本较高、扩展能力有限的问题，改用 ESP32 模组与自主设计 PCB，在降低硬件成本的同时，实现大尺寸显示屏、实体按键及 RTC 等功能扩展。
                 </li>
 
                 <li lang="en">
                     <strong>BOM Optimization, Sourcing & Delivery Management:</strong>
-                    Independently managed component selection, procurement, inventory, assembly, and order fulfillment. Evaluated alternative RTC components to address the cost and quality consistency issues of DS3231 modules through hardware redesign and driver adaptation. Managed seasonal supply disruptions through advance inventory planning and alternative sourcing considerations, while handling shipping-related damage during product delivery.
+                    Independently managed component selection, procurement, inventory, assembly, and order fulfillment. Evaluated alternative RTC components to address the cost and quality consistency issues of DS3231 chips through hardware redesign and driver adaptation. Managed seasonal supply disruptions through advance inventory planning and alternative sourcing considerations, while handling shipping-related damage during product delivery.
                 </li>
                 <li lang="zh">
                     <strong>BOM 优化、供应链与交付管理：</strong>
-                    独立负责器件选型、采购、库存、组装及订单交付。针对 DS3231 模块成本较高、市场质量不稳定的问题，通过硬件设计与驱动适配评估并实现 RTC 器件替代；在春节供应链中断期间积累提前备货及备选采购渠道管理经验，并处理产品运输损坏等交付问题。
+                    独立负责器件选型、采购、库存、组装及订单交付。针对 DS3231 芯片成本较高、市场质量不稳定的问题，通过硬件设计与驱动适配评估并实现 RTC 器件替代；在春节供应链中断期间积累提前备货及备选采购渠道管理经验，并处理产品运输损坏等交付问题。
                 </li>
 
                 <li lang="en">
@@ -1215,7 +1218,7 @@
                 </li>
                 <li lang="zh">
                     <strong>产品可靠性与商业化交付：</strong>
-                    根据功能测试、用户反馈及售后问题累计完成六轮软硬件迭代。针对 SMA 天线接口易损坏及 3D 打印外壳结构不合理等问题，持续优化 PCB 布局、接口位置及外壳结构。独立负责产品组装、测试、销售、交付及售后支持，累计销售交付 100 余台。
+                    根据功能测试、用户反馈及售后问题累计完成六轮软硬件迭代。针对 SMA 天线接口易损坏及 3D 打印外壳结构不合理等问题，持续优化 PCB 布局、接口位置及外壳结构。独立负责产品组装、测试、销售、交付及售后支持，累计销售交付 100+ 台。
                 </li>
             </ul>
         </div>
@@ -1395,6 +1398,8 @@
             <div class="item-header">
                 <span class="title" lang="en">F1 Racing Simulator Hardware Development</span>
                 <span class="title" lang="zh">F1 赛车模拟器硬件架构开发</span>
+                <span class="subtitle" lang="en">Shenzhen Renwan Technology Co., Ltd.</span>
+                <span class="subtitle" lang="zh">深圳市任玩科技有限公司</span>
                 <span class="date">2024.02 — 2025.06</span>
             </div>
             <ul>
