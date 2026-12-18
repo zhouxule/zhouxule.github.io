@@ -608,45 +608,45 @@
             <ul>
                 <li>
                     <span lang="en">
-                        <strong>Supplier Evaluation & Manufacturing Project Support:</strong>
-                        Supported supplier evaluation, quotation analysis, and supplier data management for manufacturing-related projects. Participated in several supplier visits and Bosch factory visits, gaining practical exposure to supplier capabilities, manufacturing operations, sourcing considerations, and project execution requirements.
-                    </span>
-                    <span lang="zh">
-                        <strong>供应商评估与制造项目支持：</strong>
-                        参与制造相关项目的供应商评估、报价分析及供应商数据管理；参与多家供应商及博世工厂实地考察，了解供应商技术能力、制造运营、采购决策因素及项目执行要求。
-                    </span>
-                </li>
-
-                <li>
-                    <span lang="en">
-                        <strong>Cross-functional Coordination & Project Execution:</strong>
-                        Collaborated with procurement, IT, suppliers, and overseas teams to coordinate information, follow up on project requirements, and support supplier-related activities across multiple manufacturing initiatives, including equipment localization and warehouse automation projects.
-                    </span>
-                    <span lang="zh">
-                        <strong>跨部门协同与项目执行：</strong>
-                        与采购、IT、供应商及海外团队协作，协调项目信息、跟进需求并支持供应商相关工作，参与设备本地化及仓储自动化等制造业项目的协同推进。
-                    </span>
-                </li>
-
-                <li>
-                    <span lang="en">
                         <strong>Process Integration & Data-driven Improvement:</strong>
-                        Led the continuous optimization of weekly overdue order and order confirmation follow-up processes, driving efficiency improvements from pure manual work (0%) ➔ local VBA automation tools (efficiency improvement ~90%, half a day shortened to several seconds) ➔ zero additional authorization cloud-based three-way status machine (efficiency improvement ~99%, automatic execution upon receiving emails). Based on Power Automate and Excel Office Scripts (TypeScript), achieved automatic slicing and parsing of large-volume emails, internal associated supplier filtering, precise matching of master data, merging and generating emails, human-machine collaborative draft review, and a full closed-loop for the first response time of suppliers. Further iterated into analytical tools and visualized Dashboard views.
+                        Led weekly overdue order and order confirmation reminder process requirement reviews and continuous refactoring, driving efficiency improvements from purely manual (0%) ➔ local VBA automation tool (efficiency ~90%, reduced from half a day to a few seconds) ➔ zero additional authorization cloud-based three-stream state machine (efficiency ~99%, fully automated upon receiving emails). Based on Power Automate and TypeScript, implemented full-chain closed-loop for large-volume email slicing and parsing, supplier filtering, PO item matching, merged email generation, human-in-the-loop draft review, and supplier response time backfilling, further iterating into skill tools and visual Dashboard boards distributed to all department employees.
                     </span>
                     <span lang="zh">
                         <strong>流程整合与数据驱动改进：</strong>
-                        主导每周超期订单及订单确认催办流程的持续重构，推动效率实现从纯人工（0%）➔ 本地 VBA 自动化工具（提效 ~90%，半天缩短至数秒）➔ 零额外授权云端三流状态机（提效 ~99%，收到邮件全自动执行）的跨越式演进。基于 Power Automate 与 Excel Office Scripts（TypeScript），实现大体积邮件自动切片解析、内部关联供应商过滤、主数据精确匹配、合并生成邮件、人机协同草稿复核及供应商首次响应时长全链路闭环。并进一步迭代为分析工具及可视化 Dashboard 看板。
+                        主导每周超期订单及订单确认催办流程的需求评审和持续重构，推动效率实现从纯人工（0%）➔ 本地 VBA 自动化工具（提效 ~90%，半天缩短至数秒）➔ 零额外授权云端三流状态机（提效 ~99%，收到邮件全自动执行）的跨越式演进。基于 Power Automate 与 TypeScript，实现大体积邮件自动切片解析、供应商过滤、PO 条目匹配、合并生成邮件、人机协同草稿复核及供应商响应时长回写的全链路闭环，并进一步迭代为 skill 工具及可视化 Dashboard 看板，分发至部门内所有员工。
                     </span>
                 </li>
 
                 <li>
                     <span lang="en">
                         <strong>Digital Solution Prototyping & Workflow Integration:</strong>
-                        Developed a Dify-based RAG agent prototype using a vector database and API integration to retrieve supplier information and assist with email request processing. Connected the prototype with Power Platform workflows and incorporated human review into the process, resulting in improved recall and accuracy rates.
+                        Independently designed and implemented a RAG Agent prototype based on Dify, integrating vector databases, structured knowledge slices, hybrid retrieval, and REST API to achieve precise searches for procurement categories and suppliers, as well as email requirement parsing and draft response generation. Integrated the solution end-to-end into Power Platform workflows via custom APIs, with human-in-the-loop review nodes for high-risk or ambiguous requirements, significantly improving information recall rates, response accuracy, and procurement team email handling efficiency.
                     </span>
                     <span lang="zh">
                         <strong>数字化方案原型开发与工作流集成：</strong>
-                        基于 Dify、向量数据库及 API 开发 RAG Agent 原型，用于检索供应商信息及辅助处理邮件需求；将其接入 Power Platform 工作流，并设置人工审核环节，实现了召回率和准确率的提升。
+                        独立基于 Dify 搭建 RAG Agent 原型，结合向量数据库、知识库结构化切片、混合检索及 REST API 集成，实现对采购品类和供应商的精准检索，并完成邮件需求解析与回复草稿生成；通过自定义 API 将其端到端接入 Power Platform 工作流，并针对高风险或模糊需求设置人机协同（Human-in-the-loop）审核节点，显著提升了信息召回率、回复准确率及采购团队的邮件需求处理效率。
+                    </span>
+                </li>
+
+                <li>
+                    <span lang="en">
+                        <strong>MRO Contract Price Hub & Enterprise AI Agent Skill Development:</strong>
+                        Built an end-to-end price inquiry toolchain from scratch, covering hundreds of multi-currency supplier PDF contracts. Developed Python scripts for word-level coordinate bucketing and offset anomaly cleaning, combined with sequential number continuity checks to achieve second-level extraction and conversion of landed prices into standardized data tables. Built a part number normalization + B-Tree/FTS5 dual-index engine with file fingerprint incremental synchronization based on SQLite, improving application layer queries from unresponsive large Excel/PDF searches to 20–30ms millisecond-level responses, and developed a ledger Dashboard and batch pricing export. Packaged as a skill module, using OneDrive permission decoupling and desensitized distribution, empowering non-technical procurement colleagues to efficiently complete price inquiries and expiration warnings.
+                    </span>
+                    <span lang="zh">
+                        <strong>MRO 合同价格中台与企业级 AI Agent Skill 构建：</strong>
+                        独立从零搭建覆盖上百个上千页多币种供应商 PDF 合同的端到端查价工具链。基于 Python 编写词级坐标分桶与偏移的异常清洗脚本，结合序号连续性校验实现秒级提取并换算落地价为标准格式数据表；基于 SQLite 搭建料号归一化 + B-Tree/FTS5 双级索引引擎与文件指纹增量同步，将应用层查询从超大 Excel/PDF 搜索卡顿无响应提升至 20–30ms 毫秒级响应，并开发台账 Dashboard 与批量核价导出。封装为 skill 模块，采用 OneDrive 权限解耦与脱敏分发，赋能非技术背景采购同事高效完成查价与效期预警。
+                    </span>
+                </li>
+
+                <li>
+                    <span lang="en">
+                        <strong>Supplier Evaluation & Manufacturing Project Support:</strong>
+                        Participate in supplier evaluation, quotation analysis, and data management; collaborate with procurement, IT, suppliers, and overseas teams to coordinate project information, follow up on requirements, and support supplier-related work; participate in on-site inspections and collaborative advancement of manufacturing projects such as equipment localization and warehouse automation.
+                    </span>
+                    <span lang="zh">
+                        <strong>供应商评估与制造项目支持：</strong>
+                        参与供应商评估、报价分析及数据管理；与采购、IT、供应商及海外团队协作，协调项目信息、跟进需求并支持供应商相关工作，参与设备本地化及仓储自动化等制造业项目的实地考察和协同推进。
                     </span>
                 </li>
             </ul>
@@ -773,11 +773,11 @@
             <ul>
                 <li lang="en">
                     <strong>Hardware Architecture & Custom PCB Development:</strong>
-                    Re-engineered an LILYGO TTGO-based ESP32 + SX1276 receiver into a cost-effective custom hardware platform using an ESP32 module and self-designed PCB. Replaced the relatively expensive development board while enabling additional peripherals, including a larger display, physical buttons, and an RTC module.
+                    Redesigned the hardware architecture based on the LILYGO TTGO ESP32 + SX1276 receiver solution, replacing costly development boards with an ESP32 module and a custom-designed PCB, <strong>reducing costs by 75%</strong>. Implemented additional features such as a large display screen, physical buttons, and an RTC module to enhance user satisfaction.
                 </li>
                 <li lang="zh">
                     <strong>硬件架构与定制 PCB 开发：</strong>
-                    基于 LILYGO TTGO ESP32 + SX1276 接收方案，重新设计硬件架构，采用 ESP32 模组与自主设计 PCB 替代成本较高的开发板，在降低硬件成本的同时实现大尺寸显示屏、实体按键及 RTC 模块等扩展功能。
+                    基于 LILYGO TTGO ESP32 + SX1276 接收方案，重新设计硬件架构，采用 ESP32 模组与自主设计 PCB 替代成本较高的开发板，<strong>降低成本 75%</strong>，同时实现大尺寸显示屏、实体按键及 RTC 模块等扩展功能，提高用户满意度。
                 </li>
 
                 <li lang="en">
@@ -791,11 +791,11 @@
 
                 <li lang="en">
                     <strong>End-to-End Product Validation & Deployment:</strong>
-                    Independently completed six rounds of hardware and firmware iterations, covering component procurement, cost reduction, assembly, soldering, functional testing, troubleshooting, and after-sales support. Delivered over 100 units, incorporating field feedback and failure cases into subsequent design improvements.
+                    Independently completed six rounds of hardware and firmware iterations, covering component procurement, cost reduction, assembly, soldering, functional testing, troubleshooting, and after-sales support. <strong>Delivered over 100 units</strong>, incorporating field feedback and failure cases into subsequent design improvements.
                 </li>
                 <li lang="zh">
                     <strong>产品验证与交付：</strong>
-                    独立完成六轮软硬件迭代，负责器件采购、降本、SMT 贴片、功能测试、问题排查及售后支持，累计销售交付 100+ 台。
+                    独立完成六轮软硬件迭代，负责器件采购、降本、SMT 贴片、功能测试、问题排查及售后支持，<strong>累计销售交付 100+ 台</strong>。
                 </li>
             </ul>
         </div>
@@ -893,11 +893,8 @@
                 <li lang="en"><strong>DNN Error Compensation:</strong> Investigated the impact of ranging accuracy and proposed a DNN-based model for error correction, validating the potential of ML to mitigate environmental interference in outdoor LoRa localization.</li>
                 <li lang="zh"><strong>DNN 误差补偿：</strong>研究了测距精度的影响因素，并提出基于 DNN 的误差补偿模型，验证了机器学习在缓解室外 LoRa 定位环境干扰的潜力。</li>
                 
-                <li lang="en"><strong>Field Testing & Error Analysis:</strong> Conducted a 3-week extensive field test (approx. 1,000 measurements per reference point) to evaluate spatial variability, revealing a baseline mean absolute ranging error (MAE) of roughly 3.8m.</li>
-                <li lang="zh"><strong>实地测试与误差分析：</strong>开展为期 3 周的户外实测，各参考点约 1000 次采样，评估测距误差的空间变异性，揭示基线平均绝对误差约为 3.8 米。</li>
-                
-                <li lang="en"><strong>Paper Output:</strong> Published in CANDARW 2025 (GCA'25 Workshop), IEEE Xplore, pp. 104–108.</li>
-                <li lang="zh"><strong>论文产出：</strong>相关成果发表于 CANDARW 2025 (GCA'25 Workshop)，并被 IEEE Xplore 收录。</li>
+                <li lang="en"><strong>Field Testing & Error Analysis:</strong> Conducted outdoor tests to evaluate the spatial variability of ranging errors, revealing a baseline mean absolute error (MAE) of approximately 3.8 meters, and published findings in a research paper.</li>
+                <li lang="zh"><strong>实地测试与误差分析：</strong>户外实测评估测距误差的空间变异性，揭示基线平均绝对误差 MAE 约为 3.8 米，并发表论文。</li>
             </ul>
         </div>
 
